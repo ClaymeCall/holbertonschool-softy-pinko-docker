@@ -1,12 +1,9 @@
-# Docker
+# Holberton School - Docker (Softy Pinko)
 
-This folder hosts all files for the first project of week 31 of Holberton School.
+This repository and project were made in the context of learning at Holberton School. The project goal was to learn about containerization using Docker, including creating containers, managing images, and deploying applications in isolated environments.
 
-## Folders
-### task0
-### task1
-### task2
-### task3
-### task4
-### task5
-### task6
+## Repository Structure
+
+- **task0**: Introduction to Docker and basic container operations
+- **task1**: Dockerfile creation and image building
+- **task2**: Docker networking and multi-container applications
