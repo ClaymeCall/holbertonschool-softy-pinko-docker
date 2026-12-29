@@ -7,3 +7,8 @@ This repository and project were made in the context of learning at Holberton Sc
 - **task0**: Introduction to Docker and basic container operations
 - **task1**: Dockerfile creation and image building
 - **task2**: Docker networking and multi-container applications
+
+## AI Usage Disclosure
+
+This project was developed entirely without AI assistance: no AI code generation tools or AI-assisted programming were used.
+
